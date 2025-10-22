@@ -1,0 +1,6 @@
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesDataAccessLayer\bin\Debug\CountriesDataAccessLayer.dll
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesDataAccessLayer\bin\Debug\CountriesDataAccessLayer.pdb
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesDataAccessLayer\obj\Debug\CountriesDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesDataAccessLayer\obj\Debug\CountriesDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesDataAccessLayer\obj\Debug\CountriesDataAccessLayer.dll
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesDataAccessLayer\obj\Debug\CountriesDataAccessLayer.pdb

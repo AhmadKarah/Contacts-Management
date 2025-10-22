@@ -1,0 +1,6 @@
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsDataAccessLayer\bin\Debug\ContactsDataAccessLayer.dll
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsDataAccessLayer\bin\Debug\ContactsDataAccessLayer.pdb
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsDataAccessLayer\obj\Debug\ContactsDataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsDataAccessLayer\obj\Debug\ContactsDataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsDataAccessLayer\obj\Debug\ContactsDataAccessLayer.dll
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsDataAccessLayer\obj\Debug\ContactsDataAccessLayer.pdb

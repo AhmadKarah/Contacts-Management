@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80EA07F1-1559-44C1-BCCB-6783544E5F15}|ContactsConsoleApp\\ContactsConsoleApp-PresentationalLayer.csproj|c:\\users\\ahmad\\source\\repos\\contactsconsoleapp\\contactsconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80EA07F1-1559-44C1-BCCB-6783544E5F15}|ContactsConsoleApp\\ContactsConsoleApp-PresentationalLayer.csproj|solutionrelative:contactsconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F299F-8C03-4115-936D-371DB579151B}|ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj|c:\\users\\ahmad\\source\\repos\\contactsconsoleapp\\contactsdataaccesslayer\\countriesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F299F-8C03-4115-936D-371DB579151B}|ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj|solutionrelative:contactsdataaccesslayer\\countriesdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A568AAF-17DC-4D33-A3E5-0892F7E9D88F}|ContactsBuinessLayer\\ContactsBuinessLayer.csproj|c:\\users\\ahmad\\source\\repos\\contactsconsoleapp\\contactsbuinesslayer\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A568AAF-17DC-4D33-A3E5-0892F7E9D88F}|ContactsBuinessLayer\\ContactsBuinessLayer.csproj|solutionrelative:contactsbuinesslayer\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F299F-8C03-4115-936D-371DB579151B}|ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj|c:\\users\\ahmad\\source\\repos\\contactsconsoleapp\\contactsdataaccesslayer\\clsdataaccesssettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F299F-8C03-4115-936D-371DB579151B}|ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj|solutionrelative:contactsdataaccesslayer\\clsdataaccesssettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A568AAF-17DC-4D33-A3E5-0892F7E9D88F}|ContactsBuinessLayer\\ContactsBuinessLayer.csproj|C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\contactsbuinesslayer\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A568AAF-17DC-4D33-A3E5-0892F7E9D88F}|ContactsBuinessLayer\\ContactsBuinessLayer.csproj|solutionrelative:contactsbuinesslayer\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{187F299F-8C03-4115-936D-371DB579151B}|ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj|C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\contactsdataaccesslayer\\contactdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{187F299F-8C03-4115-936D-371DB579151B}|ContactsDataAccessLayer\\ContactsDataAccessLayer.csproj|solutionrelative:contactsdataaccesslayer\\contactdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Country.cs",
+              "DocumentMoniker": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\ContactsBuinessLayer\\Country.cs",
+              "RelativeDocumentMoniker": "ContactsBuinessLayer\\Country.cs",
+              "ToolTip": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\ContactsBuinessLayer\\Country.cs",
+              "RelativeToolTip": "ContactsBuinessLayer\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:02:48.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "clsDataAccessSettings.cs",
+              "DocumentMoniker": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\ContactsDataAccessLayer\\clsDataAccessSettings.cs",
+              "RelativeDocumentMoniker": "ContactsDataAccessLayer\\clsDataAccessSettings.cs",
+              "ToolTip": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\ContactsDataAccessLayer\\clsDataAccessSettings.cs",
+              "RelativeToolTip": "ContactsDataAccessLayer\\clsDataAccessSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:01:04.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CountriesDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\ContactsDataAccessLayer\\CountriesDataAccess.cs",
+              "RelativeDocumentMoniker": "ContactsDataAccessLayer\\CountriesDataAccess.cs",
+              "ToolTip": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\ContactsDataAccessLayer\\CountriesDataAccess.cs",
+              "RelativeToolTip": "ContactsDataAccessLayer\\CountriesDataAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:58:12.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ContactData.cs",
+              "DocumentMoniker": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\ContactsDataAccessLayer\\ContactData.cs",
+              "RelativeDocumentMoniker": "ContactsDataAccessLayer\\ContactData.cs",
+              "ToolTip": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\ContactsDataAccessLayer\\ContactData.cs",
+              "RelativeToolTip": "ContactsDataAccessLayer\\ContactData.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAywAcBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:01:44.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\ContactsBuinessLayer\\Contact.cs",
+              "RelativeDocumentMoniker": "ContactsBuinessLayer\\Contact.cs",
+              "ToolTip": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\ContactsBuinessLayer\\Contact.cs",
+              "RelativeToolTip": "ContactsBuinessLayer\\Contact.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAywHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:00:53.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\ContactsConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "ContactsConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\ahmad\\source\\repos\\ContactsConsoleApp\\ContactsConsoleApp\\Program.cs",
+              "RelativeToolTip": "ContactsConsoleApp\\Program.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAAAPgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T11:58:27.728Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsBuinessLayer\bin\Debug\ContactsBuinessLayer.dll
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsBuinessLayer\bin\Debug\ContactsBuinessLayer.pdb
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsBuinessLayer\bin\Debug\ContactsDataAccessLayer.dll
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsBuinessLayer\bin\Debug\ContactsDataAccessLayer.pdb
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsBuinessLayer\obj\Debug\ContactsBuinessLayer.csproj.AssemblyReference.cache
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsBuinessLayer\obj\Debug\ContactsBuinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsBuinessLayer\obj\Debug\Contacts.629730E8.Up2Date
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsBuinessLayer\obj\Debug\ContactsBuinessLayer.dll
+C:\Users\ahmad\source\repos\ContactsConsoleApp\ContactsBuinessLayer\obj\Debug\ContactsBuinessLayer.pdb

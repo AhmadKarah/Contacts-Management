@@ -1,0 +1,9 @@
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesBusinessLayer\bin\Debug\CountriesBusinessLayer.dll
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesBusinessLayer\bin\Debug\CountriesBusinessLayer.pdb
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesBusinessLayer\bin\Debug\CountriesDataAccessLayer.dll
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesBusinessLayer\bin\Debug\CountriesDataAccessLayer.pdb
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesBusinessLayer\obj\Debug\CountriesBusinessLayer.csproj.AssemblyReference.cache
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesBusinessLayer\obj\Debug\CountriesBusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesBusinessLayer\obj\Debug\Countrie.2CC182F7.Up2Date
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesBusinessLayer\obj\Debug\CountriesBusinessLayer.dll
+C:\Users\ahmad\source\repos\ContactsConsoleApp\CountriesBusinessLayer\obj\Debug\CountriesBusinessLayer.pdb

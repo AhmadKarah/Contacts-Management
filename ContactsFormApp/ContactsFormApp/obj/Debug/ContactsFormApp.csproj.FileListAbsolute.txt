@@ -1,0 +1,17 @@
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\bin\Debug\ContactsFormApp.exe.config
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\bin\Debug\ContactsFormApp.exe
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\bin\Debug\ContactsFormApp.pdb
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\bin\Debug\ContactsBuinessLayer.dll
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\bin\Debug\ContactsDataAccessLayer.dll
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\bin\Debug\ContactsBuinessLayer.pdb
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\bin\Debug\ContactsDataAccessLayer.pdb
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\obj\Debug\ContactsFormApp.csproj.AssemblyReference.cache
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\obj\Debug\ContactsFormApp.frmListContacts.resources
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\obj\Debug\ContactsFormApp.Properties.Resources.resources
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\obj\Debug\ContactsFormApp.csproj.GenerateResource.cache
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\obj\Debug\ContactsFormApp.csproj.CoreCompileInputs.cache
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\obj\Debug\Contacts.4E1478FC.Up2Date
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\obj\Debug\ContactsFormApp.exe
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\obj\Debug\ContactsFormApp.pdb
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\obj\Debug\ContactsFormApp.exe.config
+C:\Users\ahmad\source\repos\ContactsFormApp\ContactsFormApp\obj\Debug\ContactsFormApp.Form2.resources
